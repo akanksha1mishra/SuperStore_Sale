@@ -1,12 +1,80 @@
-Project Analysis Description – Superstore Sales Dashboard (Power BI Project)
+📊 Superstore Sales & Performance Analytics (Power BI)
 
 
-The Superstore Sales Dashboard is an interactive Power BI project that analyzes key business metrics across multiple dimensions. This dashboard allows users to view the overall sales performance, profitability, and customer behavior for various regions, categories, and time periods.
+📌 Project Overview
 
-The overview `dashboard ` highlights some key indicators: Total Sales equal 522.4K, while the Profit was 67.9K; Quantity Sold-7,298 and Average Quantity per Order-3.9. Sales have been analyzed based on Customer Segment, Payment Mode, Shipping Mode, and Product Category. Corporate and Consumer segments come out to be the biggest contributors towards the total revenue generated. Office Supplies came out on top in category sales, followed by Technology and then Furniture, with subcategories like Phones, Chairs, and Binders being the top performers within these categories.
+This project focuses on analyzing Superstore sales data using Power BI to gain actionable business insights. The dashboard provides a clear view of sales performance, profitability, customer behavior, and regional trends to support data-driven decision-making.
 
-Geographical insights show the spread of sales and profit by state to realize where to concentrate the strategies. Time-based visuals track sales and profit trends from 2019 to 2020, showing consistent growth during the latter part of each year.
+🎯 Objectives
 
-The Sales Forecast dashboard further extends the analysis by implementing a 15-day sales forecast using time-series trends. It helps predict future sales patterns and points to possible opportunities. City-level analysis underlines Yonkers, Wilmington, and York as leading cities in sales volume.
+Analyze overall sales, profit, and quantity trends
 
-Overall, this Power BI project provides actionable insights for management in improving regional strategies, optimizing product performance, and making better decisions by data-driven forecasting and visualization.
+Identify top-performing and underperforming products
+
+Understand customer and regional performance
+
+Track key business KPIs for strategic planning
+
+🗂️ Dataset Description
+
+The dataset includes:
+
+Order Date & Ship Date
+
+Customer Details
+
+Product Categories & Sub-Categories
+
+Sales, Profit, Discount, and Quantity
+
+Regional and Segment Information
+
+🔧 Data Preparation
+
+Removed duplicates and handled missing values
+
+Standardized date formats
+
+Created calculated columns and measures using DAX
+
+Built relationships between tables (if applicable)
+
+📈 Dashboard Features
+
+KPI Cards: Total Sales, Total Profit, Orders, Profit Margin
+
+Sales Trend Analysis (Monthly / Yearly)
+
+Category & Sub-Category Performance
+
+Regional & Segment-wise Analysis
+
+Top Products & Customers
+
+Interactive filters and slicers for dynamic insights
+
+🛠️ Tools & Technologies
+
+Power BI Desktop
+
+DAX (Data Analysis Expressions)
+
+Excel / CSV Dataset
+
+💡 Key Insights
+
+Identified regions contributing the highest profit
+
+Highlighted products with high sales but low profit
+
+Discovered seasonal sales patterns
+
+Analyzed customer segments driving maximum revenue
+
+🚀 How to Use
+
+Download the .pbix file from the repository
+
+Open it using Power BI Desktop
+
+Explore the dashboard using filters and slicers
